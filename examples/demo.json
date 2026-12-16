@@ -1,0 +1,12 @@
+{
+  "split": "held",
+  "index": 0,
+  "design": "gp",
+  "dx": 8,
+  "dy": 0,
+  "seed": 501,
+  "dose": 1,
+  "noise": "full",
+  "calibrate": true,
+  "params": {}
+}

@@ -1,0 +1,7 @@
+{
+  "scale": 1.1276108969954388,
+  "primary": "gain",
+  "alternative": "orth",
+  "paired": "unroll",
+  "calibration": "16 zero samples quenched per group; global 95th percentile of held-back validation null; fixed for held and shifted"
+}
